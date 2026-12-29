@@ -1,0 +1,4 @@
+year,revenue,gross_profit,net_profit,deducted_net_profit,operating_cash_flow,accounts_receivable,inventory,total_assets,total_liabilities,rd_investment,rd_capitalized,top5_customer_revenue_share_pct,related_party_revenue_share_pct,government_subsidy
+2023,10000,3000,1000,950,810,1506.85,1500,15000,6000,500,50,38.0,8.0,100
+2024,12000,3840,1250,1100,750,2483.84,2000,18000,8100,650,130,48.0,15.0,200
+2025,13200,4488,1500,1150,585,3725.75,2904,21000,10500,800,320,57.3,22.7,370.5
